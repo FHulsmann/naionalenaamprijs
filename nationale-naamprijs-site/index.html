@@ -139,6 +139,42 @@
 
     .hero-note { font-size: 0.84rem; color: var(--nnp-muted); max-width: 300px; }
 
+    .hero-badge { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; }
+    .hero-badge-dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--nnp-orange-deep);
+      box-shadow: 0 0 0 0 rgba(255,92,0,0.5);
+      animation: nnp-pulse 2s infinite;
+    }
+    @keyframes nnp-pulse {
+      0%   { box-shadow: 0 0 0 0 rgba(255,92,0,0.5); }
+      70%  { box-shadow: 0 0 0 8px rgba(255,92,0,0); }
+      100% { box-shadow: 0 0 0 0 rgba(255,92,0,0); }
+    }
+    @media (prefers-reduced-motion: reduce) { .hero-badge-dot { animation: none; } }
+
+    .hero-sub strong { font-weight: 600; color: var(--nnp-navy); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 22px;
+      border-radius: 999px;
+      border: 1px solid rgba(2,27,58,0.2);
+      background: #fff;
+      color: var(--nnp-navy);
+      font-size: 0.93rem;
+      font-weight: 500;
+      font-family: 'DM Sans', sans-serif;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .btn-secondary:hover {
+      border-color: var(--nnp-teal);
+      background: rgba(0,164,184,0.06);
+      text-decoration: none;
+    }
+
     @media (max-width: 800px) {
       .hero-card { grid-template-columns: 1fr; }
       .hero-side { display: none; }
@@ -774,20 +810,18 @@
         <div class="hero-main">
           <div class="hero-top-row">
             <img src="logo-nnp.svg" alt="Nationale Naamprijs logo" class="hero-logo">
-            <span class="hero-badge">Winnaars 2026 bekend</span>
+            <span class="hero-badge"><span class="hero-badge-dot" aria-hidden="true"></span>Nieuw · Editie 2027</span>
           </div>
           <h1 class="hero-title">Nationale Naamprijs</h1>
           <p class="hero-sub">
-            De prijs voor namen die blijven hangen. Uit meer dan 100 inzendingen koos de jury drie winnaars.
+            De prijs voor namen die blijven hangen. De Nationale Naamprijs 2027 komt eraan: <strong>in februari openen de inzendingen</strong>. Heb jij een naam die iets oproept en meer is dan een handig label? Dan maak je kans.
           </p>
           <p class="hero-meta">
-            Uitgereikt op 25 juni 2026 · Het Wagenhuis, Breukelen
+            De winnaars van 2026 zijn LAWA, Woed en Now Now.
           </p>
           <div class="hero-cta-row">
-            <a href="#winnaars" class="btn-primary">Bekijk de winnaars →</a>
-            <span class="hero-note">
-              LAWA, Woed en Now Now winnen in de categorieën Beste Bedrijfsnaam, Mooiste Merknaam en Sterkste Rebranding.
-            </span>
+            <a href="#inschrijven" class="btn-primary">Houd me op de hoogte →</a>
+            <a href="#winnaars" class="btn-secondary">Bekijk de winnaars van 2026</a>
           </div>
         </div>
         <div class="hero-side">
